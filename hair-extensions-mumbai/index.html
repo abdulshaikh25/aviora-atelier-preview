@@ -459,6 +459,9 @@ html{scroll-padding-top:96px}
 .concerns p{margin:0;font-size:15px;color:var(--ink-2);line-height:1.5}
 @media (min-width:900px){.concerns{grid-template-columns:repeat(4,1fr)}}
 @media (min-width:900px){.atelier-head{display:grid;grid-template-columns:1fr!important;align-items:start;gap:12px}}
+.pano.two{grid-template-columns:1fr;gap:10px}
+.pano.two .frame{aspect-ratio:6/5}
+@media (min-width:700px){.pano.two{grid-template-columns:1fr 1fr;gap:16px}}
 
 /* service pages */
 .drawn{list-style:none;margin:0;padding:0;display:grid;gap:32px 24px;grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -487,13 +490,13 @@ html{scroll-padding-top:96px}
 </style>
 </head>
 <body>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "HairSalon", "name": "Aviora Atelier", "url": "https://www.avioraatelier.com/", "telephone": "+91-97593-97914", "email": "hello@avioraatelier.com", "address": {"@type": "PostalAddress", "streetAddress": "Shop No. 49, Nathani Heights, Bellasis Road, Mumbai Central", "addressLocality": "Mumbai", "postalCode": "400008", "addressRegion": "Maharashtra", "addressCountry": "IN"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "20:00"}], "sameAs": ["https://www.instagram.com/aviora_atelier/", "https://www.youtube.com/@HairSecretByMahil"], "@id": "https://www.avioraatelier.com/#salon"}, {"@context": "https://schema.org", "@type": "Service", "name": "Hair extensions in Mumbai", "serviceType": "Hair extensions in Mumbai", "url": "https://www.avioraatelier.com/hair-extensions-mumbai/", "description": "Hair extensions in Mumbai Central: keratin, micro ring, nano ring, tape-in and clip-in, in 100% Remy human hair, colour-matched and cut to blend. Free private consultation.", "areaServed": {"@type": "City", "name": "Mumbai"}, "provider": {"@id": "https://www.avioraatelier.com/#salon"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Aviora Atelier", "item": "https://www.avioraatelier.com/"}, {"@type": "ListItem", "position": 2, "name": "Hair extensions in Mumbai", "item": "https://www.avioraatelier.com/hair-extensions-mumbai/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will extensions damage my own hair?", "acceptedAnswer": {"@type": "Answer", "text": "They should not, if the weight suits your hair, they are fitted properly and you keep your move-up appointments. Damage usually comes from sets that are too heavy or left in too long. If your hair is too fragile for extensions, we will tell you."}}, {"@type": "Question", "name": "Are hair extensions permanent?", "acceptedAnswer": {"@type": "Answer", "text": "No. Keratin, ring and tape-in extensions stay in day and night, but they are moved up or replaced as your own hair grows. Clip-ins come out every evening."}}, {"@type": "Question", "name": "How long do they last?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the method, how fast your hair grows and how you look after it. We tell you what to expect from each option at your consultation, before you choose."}}, {"@type": "Question", "name": "Is my hair long enough?", "acceptedAnswer": {"@type": "Answer", "text": "It needs to be long enough to cover the joins. Send us a photo on WhatsApp and we will tell you."}}, {"@type": "Question", "name": "Can I wash, tie up and style them?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This is human hair, so you can wash, tie and heat-style it. Keep heat low, use a protectant, and keep conditioner and oil away from the joins."}}, {"@type": "Question", "name": "Do men wear extensions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for length or fullness. If the hair is thinning on top, a hair patch is usually the better answer."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the length, the amount of hair and the method. We give you an exact price before you commit to anything. The consultation is complimentary."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "HairSalon", "name": "Aviora Atelier", "url": "https://www.avioraatelier.com/", "telephone": "+91-97593-97914", "email": "hello@avioraatelier.com", "address": {"@type": "PostalAddress", "streetAddress": "Shop No. 49, Nathani Heights, Bellasis Road, Mumbai Central", "addressLocality": "Mumbai", "postalCode": "400008", "addressRegion": "Maharashtra", "addressCountry": "IN"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:30", "closes": "20:00"}], "sameAs": ["https://www.instagram.com/aviora_atelier/", "https://www.youtube.com/@HairSecretByMahil"], "@id": "https://www.avioraatelier.com/#salon"}, {"@context": "https://schema.org", "@type": "Service", "name": "Hair extensions in Mumbai", "serviceType": "Hair extensions in Mumbai", "url": "https://www.avioraatelier.com/hair-extensions-mumbai/", "description": "Hair extensions in Mumbai Central: keratin, micro ring, nano ring, tape-in and clip-in, in 100% Remy human hair, colour-matched and cut to blend. Free private consultation.", "areaServed": {"@type": "City", "name": "Mumbai"}, "provider": {"@id": "https://www.avioraatelier.com/#salon"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Aviora Atelier", "item": "https://www.avioraatelier.com/"}, {"@type": "ListItem", "position": 2, "name": "Hair extensions in Mumbai", "item": "https://www.avioraatelier.com/hair-extensions-mumbai/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will extensions damage my own hair?", "acceptedAnswer": {"@type": "Answer", "text": "They should not, if the weight suits your hair, they are fitted properly and you keep your move-up appointments. Damage usually comes from sets that are too heavy or left in too long. If your hair is too fragile for extensions, we will tell you."}}, {"@type": "Question", "name": "Are hair extensions permanent?", "acceptedAnswer": {"@type": "Answer", "text": "No. Keratin, ring and tape-in extensions stay in day and night, but they are moved up or replaced as your own hair grows. Clip-ins come out every evening."}}, {"@type": "Question", "name": "How long do they last?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the method, how fast your hair grows and how you look after it. We tell you what to expect from each option at your consultation, before you choose."}}, {"@type": "Question", "name": "Is my hair long enough?", "acceptedAnswer": {"@type": "Answer", "text": "It needs to be long enough to cover the joins. Send us a photo on WhatsApp and we will tell you."}}, {"@type": "Question", "name": "Can I wash, tie up and style them?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This is human hair, so you can wash, tie and heat-style it. Keep heat low, use a protectant, and keep conditioner and oil away from the joins."}}, {"@type": "Question", "name": "Do men wear extensions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for length or fullness. If the hair is thinning on top, a hair patch is usually the better answer."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the length, the amount of hair and the method. We give you an exact price before you commit to anything. The consultation is complimentary."}}]}]</script>
 <div id="top" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="topline" role="note">
   <div class="wrap">
-    <span>Mumbai Central · Open daily, 11 am to 8 pm · By appointment</span>
+    <span>Mumbai Central · Open daily, 10:30 am to 8 pm · By appointment</span>
     <span>Call or WhatsApp <a href="tel:+919759397914">+91 97593 97914</a></span>
   </div>
 </div>
@@ -540,7 +543,7 @@ html{scroll-padding-top:96px}
     <div class="menu-foot">
       <a class="btn" href="https://avioraatelier.dayschedule.com/" target="_blank" rel="noopener">Book a private consultation</a>
       <a class="btn outline" href="https://wa.me/919759397914?text=Hello%20Aviora%20Atelier%2C%20I%20would%20like%20to%20know%20more%20about%20hair%20extensions." target="_blank" rel="noopener">Message us on WhatsApp</a>
-      <p class="small">Open daily, 11 am to 8 pm · <span class="copyable">+91 97593 97914</span></p>
+      <p class="small">Open daily, 10:30 am to 8 pm · <span class="copyable">+91 97593 97914</span></p>
     </div>
   </div>
 </div>
@@ -584,12 +587,30 @@ html{scroll-padding-top:96px}
 <div class="dept-head"><p class="label gold">The method</p><h2 id="method-title">Look, match, fit, <em>blend</em>.</h2><p class="intro">The blend is a haircut, not just an attachment.</p></div>
 <ol class="steps"><li><span class="num" aria-hidden="true">I</span><h3>Private consultation</h3><p>We look at your hair and scalp, and what you want from it.</p></li><li><span class="num" aria-hidden="true">II</span><h3>Colour match</h3><p>Shades are held against your own hair, roots and ends.</p></li><li><span class="num" aria-hidden="true">III</span><h3>Fitting</h3><p>Attached by hand, then cut into your own shape.</p></li><li><span class="num" aria-hidden="true">IV</span><h3>Move-up</h3><p>As your hair grows, the joins are moved back up.</p></li></ol>
 </div></section>
-<section class="dept band" id="cost" aria-labelledby="cost-title"><div class="wrap">
+<!-- The atelier -->
+<section class="atelier" id="atelier" aria-labelledby="atelier-title">
+  <div class="wrap">
+    <div class="atelier-head">
+      <p class="label">The atelier</p>
+      <h2 id="atelier-title">A quiet room in Mumbai Central, <em>built for privacy</em>.</h2>
+      <p class="intro">Warm light, wood and marble, and nobody watching.</p>
+    </div>
+    <figure class="pano two"><div class="frame"><img src="../media/img/atelier-desk.jpg" alt="The Aviora Atelier reception desk: dark wood with the lit Aviora sign, beside a marble table." width="1080" height="900" loading="lazy"></div><div class="frame"><img src="../media/img/atelier-sofa.jpg" alt="The waiting area at Aviora Atelier: a grey velvet sofa against a patterned gold wall." width="810" height="675" loading="lazy"></div></figure>
+    <ul class="suite-points">
+      <li><b>Private suites</b><span>For every consultation and fitting.</span></li>
+      <li><b>By appointment</b><span>Seen at a time you choose.</span></li>
+      <li><b>Confidential</b><span>No pressure to decide on the day.</span></li>
+      <li><b>Discreet booking</b><span>Online, or a quiet message on WhatsApp.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="dept" id="cost" aria-labelledby="cost-title"><div class="wrap">
 <div class="dept-head"><p class="label gold">Your quote</p><h2 id="cost-title">What affects the cost.</h2><p class="intro">Every quote is for one person, so we look before we name a figure.</p></div>
 <div class="quote-row"><ul class="ledger"><li><span>Length</span><span>How far past your own hair you want to go</span></li><li><span>Fullness</span><span>How much hair it takes</span></li><li><span>Method</span><span>Keratin, ring, tape or clip</span></li><li><span>Colour</span><span>A close match, or a new shade</span></li><li><span>Upkeep</span><span>How often you will need a move-up</span></li></ul>
 <div class="quote-side"><p>Send us a photo of your hair from the back, in daylight, and the length you would like. We will come back with a quote.</p><a class="btn" href="https://wa.me/919759397914?text=Hello%20Aviora%20Atelier%2C%20I%20would%20like%20a%20quote%20for%20hair%20extensions." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 18.5 5.2 15A7.5 7.5 0 1 1 8.6 18.2Z" stroke-linejoin="round"/><path d="M9 10.5h6M9 13h4" stroke-linecap="round"/></svg>Get your quote on WhatsApp</a></div></div>
 </div></section>
-<section class="dept" id="questions" aria-labelledby="faq-title"><div class="wrap"><div class="faq-layout">
+<section class="dept band" id="questions" aria-labelledby="faq-title"><div class="wrap"><div class="faq-layout">
 <div class="dept-head" style="grid-template-columns:1fr;align-items:start;align-content:start;margin-bottom:0"><p class="label gold">Before you book</p><h2 id="faq-title">What people ask about extensions.</h2><p class="intro">Anything not answered here, ask us on WhatsApp.</p></div>
 <div class="faq"><details open><summary>Will extensions damage my own hair?<span class="pm" aria-hidden="true"></span></summary><div class="answer"><p>They should not, if the weight suits your hair, they are fitted properly and you keep your move-up appointments. Damage usually comes from sets that are too heavy or left in too long. If your hair is too fragile for extensions, we will tell you.</p></div></details>
 <details><summary>Are hair extensions permanent?<span class="pm" aria-hidden="true"></span></summary><div class="answer"><p>No. Keratin, ring and tape-in extensions stay in day and night, but they are moved up or replaced as your own hair grows. Clip-ins come out every evening.</p></div></details>
@@ -599,7 +620,7 @@ html{scroll-padding-top:96px}
 <details><summary>Do men wear extensions?<span class="pm" aria-hidden="true"></span></summary><div class="answer"><p>Yes, for length or fullness. If the hair is thinning on top, a <a href="../hair-patch-mumbai/">hair patch</a> is usually the better answer.</p></div></details>
 <details><summary>What does it cost?<span class="pm" aria-hidden="true"></span></summary><div class="answer"><p>It depends on the length, the amount of hair and the method. We give you an exact price before you commit to anything. The consultation is complimentary.</p><a class="btn" href="https://wa.me/919759397914?text=Hello%20Aviora%20Atelier%2C%20I%20would%20like%20a%20quote%20for%20hair%20extensions." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 18.5 5.2 15A7.5 7.5 0 1 1 8.6 18.2Z" stroke-linejoin="round"/><path d="M9 10.5h6M9 13h4" stroke-linecap="round"/></svg>Get your quote</a></div></details>
 </div></div></div></section>
-<section class="dept band" aria-labelledby="next-title"><div class="wrap">
+<section class="dept" aria-labelledby="next-title"><div class="wrap">
 <div class="dept-head"><p class="label gold">Also at the atelier</p><h2 id="next-title">Not quite what you need?</h2><p class="intro">Two other ways we can help.</p></div>
 <ul class="next"><li><a href="../hair-patch-mumbai/"><div><b>Hair patch</b><span>For a thinning front, crown or top.</span></div><span class="label" aria-hidden="true">→</span></a></li><li><a href="../non-surgical-hair-replacement-mumbai/"><div><b>Non-surgical hair replacement</b><span>Full coverage for men and women, without surgery.</span></div><span class="label" aria-hidden="true">→</span></a></li></ul>
 </div></section>
@@ -609,7 +630,7 @@ html{scroll-padding-top:96px}
     <div style="display:grid;gap:22px">
       <p class="label">Begin here</p>
       <h2 id="closing-title">Your first consultation is <em>private</em> and complimentary.</h2>
-      <p>Book a time, or message us first. 11 am to 8 pm, every day.</p>
+      <p>Book a time, or message us first. 10:30 am to 8 pm, every day.</p>
     </div>
     <div style="display:grid;gap:14px">
       <a class="btn" href="https://avioraatelier.dayschedule.com/" target="_blank" rel="noopener">Book a private consultation</a>
@@ -638,7 +659,7 @@ html{scroll-padding-top:96px}
       </div>
       <div>
         <h3>Hours</h3>
-        <p>Open every day<br>11 am to 8 pm<br><span class="small">By appointment</span></p>
+        <p>Open every day<br>10:30 am to 8 pm<br><span class="small">By appointment</span></p>
       </div>
       <div>
         <h3>Contact</h3>

@@ -41,7 +41,7 @@
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{background:var(--paper);color:var(--ink);font-family:var(--f-text);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-text);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--paper)}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -379,7 +379,7 @@ blockquote{margin:0}
 .copyable{user-select:all}
 .colophon{margin-top:44px;padding-top:16px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:14px;color:var(--ink-2)}
 @media (min-width:700px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:1000px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+@media (min-width:1000px){.foot-grid{grid-template-columns:1.3fr 1.4fr 1fr 1.2fr .8fr}}
 
 /* persistent actions */
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--paper);border-top:1px solid var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px;padding:10px max(12px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px, env(safe-area-inset-left, 0px));transform:translateY(110%);transition:transform .3s ease}
@@ -441,8 +441,8 @@ blockquote{margin:0}
   .reviews>.rv{flex:0 0 82%;scroll-snap-align:start;border:1px solid var(--rule);padding:18px;background:var(--paper)}
 }
 @media (min-width:900px){
-  .disciplines{grid-template-rows:repeat(5,auto);row-gap:0}
-  .disc{display:grid!important;grid-row:span 5;grid-template-rows:subgrid;row-gap:20px}
+  .disciplines{grid-template-rows:repeat(6,auto);row-gap:0}
+  .disc{display:grid!important;grid-row:span 6;grid-template-rows:subgrid;row-gap:20px}
 }
 @media (max-width:699px){.detail ul{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 6px;scroll-padding-inline:20px;scrollbar-width:none}.detail ul::-webkit-scrollbar{display:none}.detail li{flex:0 0 78%;scroll-snap-align:start}}
 html{scroll-padding-top:96px}
@@ -669,6 +669,7 @@ html{scroll-padding-top:96px}
           <li><span>Hair</span><span>100% Remy human hair</span></li>
           <li><span>Upkeep</span><span>Regular maintenance at the atelier</span></li>
         </ul>
+        <a class="textlink" href="hair-patch-mumbai/" style="justify-self:start;align-self:start">Hair patch in Mumbai <span aria-hidden="true">→</span></a>
       </article>
       <article class="disc" id="extensions" aria-labelledby="disc-2">
         <p class="label gold">For length and volume</p>
@@ -682,6 +683,7 @@ html{scroll-padding-top:96px}
           <li><span>Colour</span><span>Matched, or coloured extensions</span></li>
           <li><span>Upkeep</span><span>Move-up appointments</span></li>
         </ul>
+        <a class="textlink" href="hair-extensions-mumbai/" style="justify-self:start;align-self:start">Hair extensions in Mumbai <span aria-hidden="true">→</span></a>
       </article>
     </div>
     <div class="care-strip">
@@ -782,7 +784,7 @@ html{scroll-padding-top:96px}
 <section class="dept" id="questions" aria-labelledby="faq-title">
   <div class="wrap">
     <div class="faq-layout">
-      <div class="dept-head" style="grid-template-columns:1fr;align-items:start;margin-bottom:0">
+      <div class="dept-head" style="grid-template-columns:1fr;align-items:start;align-content:start;margin-bottom:0">
         <p class="label gold">Living with it</p>
         <h2 id="faq-title">The questions everyone asks first.</h2>
         <p class="intro">Anything not answered here, ask us on WhatsApp.</p>
@@ -814,7 +816,7 @@ html{scroll-padding-top:96px}
         </details>
         <details>
           <summary>What does it cost?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><p>It depends on the area covered, the base, and the length and density of hair. We give you an exact price at your consultation, before you commit to anything. The consultation itself is complimentary.</p></div>
+          <div class="answer"><p>It depends on the area covered, the base, and the length and density of hair. We give you an exact price at your consultation, before you commit to anything. The consultation itself is complimentary.</p><a class="btn" style="margin-top:16px" href="https://wa.me/919759397914?text=Hello%20Aviora%20Atelier%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 18.5 5.2 15A7.5 7.5 0 1 1 8.6 18.2Z" stroke-linejoin="round"/><path d="M9 10.5h6M9 13h4" stroke-linecap="round"/></svg>Get your quote</a></div>
         </details>
         <details>
           <summary>How often do I need to come back?<span class="pm" aria-hidden="true"></span></summary>
@@ -888,6 +890,14 @@ html{scroll-padding-top:96px}
         <h3>Visit the atelier</h3>
         <address class="copyable">Shop no. 49, Nathani Heights<br>Bellasis Road, Mumbai Central<br>Mumbai 400008</address>
         <p style="margin-top:12px"><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Aviora+Atelier+Nathani+Heights+Bellasis+Road+Mumbai+Central" target="_blank" rel="noopener">Get directions <span aria-hidden="true">→</span></a></p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="non-surgical-hair-replacement-mumbai/">Non-surgical hair replacement</a></li>
+          <li><a href="hair-patch-mumbai/">Hair patch</a></li>
+          <li><a href="hair-extensions-mumbai/">Hair extensions</a></li>
+        </ul>
       </div>
       <div>
         <h3>Hours</h3>
